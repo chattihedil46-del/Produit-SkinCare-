@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoseGlow Skin Care — Produits & Prix</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <style>
+    .produit-image {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      background: #fdf2f5;
+    }
+  </style>
+</head>
+<body>
+  <div class="barre-promo">
+    TOUS NOS PRODUITS AFFICHÉS AVEC PHOTOS & PRIX PROMOTIONNELS — AJOUTEZ AU PANIER EN 1 CLIC
+  </div>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo-titre">RoseGlow Skin Care</a>
+      <ul class="nav-liens"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-titre">Catalogue Produits Skin Care & Prix</h1>
+    <p style="margin-bottom: 18px; color: var(--texte-secondaire);">
+      Filtrez par catégorie, consultez les photos et prix, et ajoutez vos soins directement vers la page commande.
+    </p>
+
+    <div class="barre-filtres">
+      <button type="button" class="filtre-btn actif" data-filtre="tous">Tous Les Produits</button>
+      <button type="button" class="filtre-btn" data-filtre="nettoyage">Nettoyage</button>
+      <button type="button" class="filtre-btn" data-filtre="traitement">Sérums & Traitement</button>
+      <button type="button" class="filtre-btn" data-filtre="hydratation">Hydratation</button>
+      <button type="button" class="filtre-btn" data-filtre="protection">Protection Solaire</button>
+    </div>
+
+    <div id="grille-produits" class="grille-3">
+      <!-- 1. Gel Nettoyant -->
+      <article class="carte-produit" data-categorie="nettoyage">
+        <img
+          src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='%23fcebf0'/><rect x='178' y='45' width='44' height='26' rx='6' fill='%23d48c9e'/><path d='M200 45 L242 45 L242 56 L200 56 Z' fill='%23e8aab9'/><rect x='155' y='71' width='90' height='185' rx='18' fill='%23ffffff' stroke='%23e2a9b8' stroke-width='3'/><rect x='163' y='132' width='74' height='62' rx='8' fill='%23f9dce4'/><text x='200' y='158' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='%236e3b48' text-anchor='middle'>GEL</text><text x='200' y='175' font-family='Arial, sans-serif' font-size='11' fill='%236e3b48' text-anchor='middle'>NETTOYANT</text></svg>"
+          alt="Gel Nettoyant Doux Visage"
+          class="produit-image"
+        />
+        <div class="produit-contenu">
+          <h3>Gel Nettoyant Doux</h3>
+          <p class="produit-desc">Nettoie en douceur sans assécher la peau.</p>
+          <p class="produit-prix">29 DT</p>
+          <button
+            type="button"
+            class="btn btn-secondaire btn-ajouter-panier"
+            data-id="gel-nettoyant"
+            data-nom="Gel Nettoyant Doux"
+            data-prix="29"
+          >
+            Ajouter au panier
+          </button>
+        </div>
+      </article>
+
+      <!-- 2. Sérum Niacinamide -->
+      <article class="carte-produit" data-categorie="traitement">
+        <img
+          src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='%23faeaf0'/><rect x='186' y='40' width='28' height='34' rx='10' fill='%23c97b90'/><rect x='164' y='74' width='72' height='18' rx='5' fill='%23e6a8b8'/><rect x='158' y='92' width='84' height='162' rx='16' fill='%23fff8fa' stroke='%23dfb0bd' stroke-width='3'/><rect x='166' y='135' width='68' height='68' rx='8' fill='%23f6d3de'/><text x='200' y='162' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='%23663442' text-anchor='middle'>SÉRUM</text><text x='200' y='180' font-family='Arial, sans-serif' font-size='10' fill='%23663442' text-anchor='middle'>NIACINAMIDE</text><text x='200' y='194' font-family='Arial, sans-serif' font-size='10' fill='%23663442' text-anchor='middle'>10%</text></svg>"
+          alt="Sérum Niacinamide 10%"
+          class="produit-image"
+        />
+        <div class="produit-contenu">
+          <h3>Sérum Niacinamide 10%</h3>
+          <p class="produit-desc">Resserre les pores, unifie le teint et apaise.</p>
+          <p class="produit-prix">45 DT</p>
+          <button
+            type="button"
+            class="btn btn-secondaire btn-ajouter-panier"
+            data-id="serum-niacinamide"
+            data-nom="Sérum Niacinamide 10%"
+            data-prix="45"
+          >
+            Ajouter au panier
+          </button>
+        </div>
+      </article>
+
+      <!-- 3. Crème Hydratante -->
+      <article class="carte-produit" data-categorie="hydratation">
+        <img
+          src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='%23fdf0f3'/><ellipse cx='200' cy='125' rx='78' ry='22' fill='%23e8aebc'/><rect x='122' y='125' width='156' height='22' fill='%23f2c4cf'/><ellipse cx='200' cy='147' rx='78' ry='20' fill='%23e3a3b3'/><rect x='128' y='147' width='144' height='88' rx='14' fill='%23ffffff' stroke='%23e5aebc' stroke-width='3'/><ellipse cx='200' cy='235' rx='72' ry='14' fill='%23f9e3e9'/><rect x='142' y='168' width='116' height='46' rx='8' fill='%23fce7ed'/><text x='200' y='188' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='%236e3b48' text-anchor='middle'>CRÈME</text><text x='200' y='204' font-family='Arial, sans-serif' font-size='10' fill='%236e3b48' text-anchor='middle'>HYDRATANTE</text></svg>"
+          alt="Crème Hydratante Visage"
+          class="produit-image"
+        />
+        <div class="produit-contenu">
+          <h3>Crème Hydratante</h3>
+          <p class="produit-desc">Hydratation intense et réparation de la barrière cutanée.</p>
+          <p class="produit-prix">38 DT</p>
+          <button
+            type="button"
+            class="btn btn-secondaire btn-ajouter-panier"
+            data-id="creme-hydratante"
+            data-nom="Crème Hydratante"
+            data-prix="38"
+          >
+            Ajouter au panier
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align: center; margin-top: 12px;">
+      <button type="button" class="btn btn-primaire" data-aller-page="commande.html">Finaliser Ma Commande</button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-contenu">
+      <div>
+        <h3>RoseGlow Skin Care</h3>
+        <p>Produits authentiques • Prix transparents</p>
+      </div>
+      <div class="footer-liens">
+        <a href="index.html">Accueil</a>
+        <a href="diagnostic.html">Diagnostic</a>
+        <a href="produits.html">Produits</a>
+        <a href="commande.html">Commande</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-lien-instagram>Page Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

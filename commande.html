@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoseGlow Skin Care — Passer Commande</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="barre-promo">
+    FINALISEZ VOTRE COMMANDE EN LIGNE — CODES PROMO VALIDES : <strong>GLOW15</strong>, <strong>ROSE15</strong>
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo-titre">RoseGlow Skin Care</a>
+      <ul class="nav-liens"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-titre">Formulaire De Commande Client</h1>
+
+    <div class="grille-3" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start;">
+      <section class="carte">
+        <img src="uuuuu.jpg" alt="Coffret commande Skin Care" class="photo-carte" />
+        <h2>Récapitulatif Du Panier</h2>
+        <ul id="liste-recap-panier" class="liste-panier"></ul>
+
+        <div class="champ" style="margin-top: 14px;">
+          <label for="ajout-rapide-produit">Ajouter Un Produit Rapidement</label>
+          <div style="display: flex; gap: 8px;">
+            <select id="ajout-rapide-produit"></select>
+            <button type="button" id="btn-ajout-rapide" class="btn btn-secondaire">+ Ajouter</button>
+          </div>
+        </div>
+
+        <p style="font-size: 1.15rem; margin-top: 14px;">
+          <strong>Total À Payer :</strong> <span id="total-commande" class="prix-actuel">0.00 DT</span>
+        </p>
+      </section>
+
+      <section class="boite-formulaire">
+        <h2>Vos Informations De Livraison</h2>
+        <form id="form-commande">
+          <div class="champ">
+            <label for="nom-client">Nom Et Prénom *</label>
+            <input type="text" id="nom-client" placeholder="Ex: Yasmine Ben Ali" required />
+          </div>
+
+          <div class="champ">
+            <label for="tel-client">Numéro De Téléphone *</label>
+            <input type="tel" id="tel-client" placeholder="Ex: 55 123 456" required />
+          </div>
+
+          <div class="champ">
+            <label for="ville-client">Ville / Gouvernorat *</label>
+            <input type="text" id="ville-client" placeholder="Ex: Tunis / Sousse / Sfax" required />
+          </div>
+
+          <div class="champ">
+            <label for="adresse-client">Adresse Complète *</label>
+            <input type="text" id="adresse-client" placeholder="Rue, immeuble, repère..." required />
+          </div>
+
+          <div class="champ">
+            <label for="code-promo-commande">Code Réduction (Optionnel)</label>
+            <input type="text" id="code-promo-commande" placeholder="Ex: GLOW15" />
+          </div>
+
+          <div class="champ">
+            <label for="notes-commande">Remarques (Optionnel)</label>
+            <textarea id="notes-commande" rows="3" placeholder="Heure préférée de livraison ou conseil..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primaire" style="width: 100%;">Confirmer La Commande</button>
+        </form>
+
+        <div id="confirmation-commande" class="resultat-box"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-contenu">
+      <div>
+        <h3>RoseGlow Skin Care</h3>
+        <p>Paiement à la livraison • Service client réactif</p>
+      </div>
+      <div class="footer-liens">
+        <a href="index.html">Accueil</a>
+        <a href="diagnostic.html">Diagnostic</a>
+        <a href="produits.html">Produits</a>
+        <a href="commande.html">Commande</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-lien-instagram>Page Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

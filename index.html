@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoseGlow Skin Care — Accueil & Réductions</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="barre-promo">
+    RÉDUCTIONS JUSQU'À -24% + CODE <strong>GLOW15</strong> (-15% SUPPLÉMENTAIRES)
+    <span class="chrono" id="chrono-promo">02h : 45m : 30s</span>
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo-titre">RoseGlow Skin Care</a>
+      <ul class="nav-liens"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-texte">
+        <span class="badge-rose">NOUVELLE COLLECTION ROSE PRO</span>
+        <h1>Révélez L'Éclat Naturel De Votre Peau</h1>
+        <p>
+          Découvrez nos soins visage formulés pour chaque type de peau, profitez de nos réductions exclusives,
+          faites votre diagnostic personnalisé et passez votre commande en quelques clics.
+        </p>
+        <div class="groupe-boutons">
+          <button type="button" class="btn btn-primaire" data-aller-page="diagnostic.html">Faire Mon Diagnostic</button>
+          <button type="button" class="btn btn-secondaire" data-aller-page="produits.html">Voir Les Produits & Prix</button>
+          <button type="button" class="btn btn-secondaire" data-aller-page="commande.html">Passer Commande</button>
+        </div>
+      </div>
+      <img src="dd.jpg" alt="Collection de produits Skin Care RoseGlow" class="photo-hero" />
+    </section>
+
+    <h2 class="section-titre">Réductions & Offres Spéciales Du Moment</h2>
+    <div class="grille-3">
+      <article class="carte">
+        <img src="mm.jpg" alt="Sérum Niacinamide 10%" class="photo-carte" />
+        <span class="etiquette-reduction">-24% DE RÉDUCTION</span>
+        <h3>Sérum Niacinamide 10%</h3>
+        <p>Idéal contre les imperfections et l'excès de sébum.</p>
+        <div class="prix-ligne">
+          <span class="prix-actuel">42.00 DT</span>
+          <span class="prix-ancien">55.00 DT</span>
+        </div>
+        <button type="button" class="btn btn-primaire" onclick="ajouterAuPanier('serum-niacinamide')">Ajouter au panier</button>
+      </article>
+
+      <article class="carte">
+        <img src="kk.jpg" alt="Crème Céramides Rose" class="photo-carte" />
+        <span class="etiquette-reduction">-20% DE RÉDUCTION</span>
+        <h3>Crème Céramides Rose</h3>
+        <p>Hydratation intense et réparation de la barrière cutanée.</p>
+        <div class="prix-ligne">
+          <span class="prix-actuel">48.00 DT</span>
+          <span class="prix-ancien">60.00 DT</span>
+        </div>
+        <button type="button" class="btn btn-primaire" onclick="ajouterAuPanier('creme-hydratante-ceramides')">Ajouter au panier</button>
+      </article>
+
+      <article class="carte">
+        <img src="oo.jpg" alt="Écran Solaire SPF 50+" class="photo-carte" />
+        <span class="etiquette-reduction">-20% DE RÉDUCTION</span>
+        <h3>Écran Solaire SPF 50+</h3>
+        <p>Protection quotidienne légère sans traces blanches.</p>
+        <div class="prix-ligne">
+          <span class="prix-actuel">39.00 DT</span>
+          <span class="prix-ancien">49.00 DT</span>
+        </div>
+        <button type="button" class="btn btn-primaire" onclick="ajouterAuPanier('ecran-solaire-spf50')">Ajouter au panier</button>
+      </article>
+    </div>
+
+    <h2 class="section-titre">Idée Innovante : Diagnostic Peau Intelligent</h2>
+    <div class="carte">
+      <img src="dd.jpg" alt="Diagnostic peau visage" class="photo-banniere" />
+      <h3>Trouvez Votre Routine Idéale En 30 Secondes</h3>
+      <p style="margin-bottom: 16px;">
+        Notre outil JavaScript analyse votre type de peau, votre besoin principal et votre sensibilité pour vous proposer
+        une routine claire ainsi qu'un code de réduction adapté.
+      </p>
+      <button type="button" class="btn btn-primaire" data-aller-page="diagnostic.html">Démarrer Le Diagnostic</button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-contenu">
+      <div>
+        <h3>RoseGlow Skin Care</h3>
+        <p>Soins visage professionnels • Livraison rapide</p>
+      </div>
+      <div class="footer-liens">
+        <a href="index.html">Accueil</a>
+        <a href="diagnostic.html">Diagnostic</a>
+        <a href="produits.html">Produits</a>
+        <a href="commande.html">Commande</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-lien-instagram>Page Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

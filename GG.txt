@@ -1,0 +1,63 @@
+import numpy as np
+
+A = np.array([[2, 1, 3], [1, 4, 2], [3, 2, 5]])
+B = np.array([[1, 2], [3, 4], [5, 6]])
+```[cite: 3]
+
+---
+
+### 2. Afficher les deux matrices.
+
+```python
+print("Matrice A :\n", A)
+print("Matrice B :\n", B)
+```[cite: 3]
+
+---
+
+### 3. Déterminer les dimensions de $A$ et $B$.
+
+En NumPy, l'attribut `.shape` renvoie `(nombre_de_lignes, nombre_de_colonnes)` :
+
+```python
+print("Dimensions de A :", A.shape)  # (3, 3) -> 3 lignes et 3 colonnes
+print("Dimensions de B :", B.shape)  # (3, 2) -> 3 lignes et 2 colonnes
+```
+
+---
+
+### 4. Calculer la somme de chaque colonne de la matrice $B$.
+
+Avec `axis=0`, la somme s'effectue verticalement (le long des lignes, donc **par colonne**) :
+
+```python
+somme_col_B = np.sum(B, axis=0)
+print("Somme de chaque colonne de B :", somme_col_B)
+# Résultat : [9, 12] (Colonne 1 : 1+3+5 = 9 ; Colonne 2 : 2+4+6 = 12)
+```[cite: 3]
+
+---
+
+### 5. Calculer la somme de chaque ligne de la matrice $A$.
+
+Avec `axis=1`, la somme s'effectue horizontalement (le long des colonnes, donc **par ligne**) :
+
+```python
+somme_lig_A = np.sum(A, axis=1)
+print("Somme de chaque ligne de A :", somme_lig_A)
+# Résultat : [6, 7, 10] (Ligne 1 : 2+1+3 = 6 ; Ligne 2 : 1+4+2 = 7 ; Ligne 3 : 3+2+5 = 10)
+```
+
+---
+
+### 6. Calculer les transposées des matrices $A$ et $B$, puis déterminer les dimensions des matrices transposées $A^T$ et $B^T$. Que remarquez-vous ?
+
+```python
+AT = A.T
+BT = B.T
+
+print("Transposée de A :\n", AT)
+print("Dimensions de A^T :", AT.shape)  # (3, 3)
+
+print("Transposée de B :\n", BT)
+print("Dimensions de B^T :", BT.shape)  # (2, 3)

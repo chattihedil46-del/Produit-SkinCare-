@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoseGlow Skin Care — Diagnostic Peau</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="barre-promo">
+    DIAGNOSTIC PERSONNALISÉ = CODE PROMO <strong>GLOW15</strong> (-15% SUR VOTRE COMMANDE)
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo-titre">RoseGlow Skin Care</a>
+      <ul class="nav-liens"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-titre">Diagnostic De Peau Interactif</h1>
+    <p style="margin-bottom: 24px; color: var(--texte-secondaire);">
+      Répondez à ces 3 questions pour obtenir votre routine personnalisée et votre recommandation produit.
+    </p>
+
+    <div class="boite-formulaire">
+      <img src="images/diagnostic-peau.jpg" alt="Analyse de peau" class="photo-banniere" />
+
+      <form id="form-diagnostic">
+        <div class="champ">
+          <label for="type-peau">1. Quel Est Votre Type De Peau ?</label>
+          <select id="type-peau" required>
+            <option value="">-- Choisir votre type de peau --</option>
+            <option value="grasse">Peau grasse</option>
+            <option value="seche">Peau sèche</option>
+            <option value="mixte">Peau mixte</option>
+          </select>
+        </div>
+
+        <div class="champ">
+          <label for="probleme-peau">2. Quel Est Votre Objectif Principal ?</label>
+          <select id="probleme-peau" required>
+            <option value="">-- Choisir votre objectif --</option>
+            <option value="imperfections">Réduire les imperfections et brillances</option>
+            <option value="secheresse">Hydrater et apaiser en profondeur</option>
+            <option value="eclat">Booster l'éclat et unifier le teint</option>
+          </select>
+        </div>
+
+        <div class="champ">
+          <label for="sensibilite-peau">3. Quel Est Votre Niveau De Sensibilité ?</label>
+          <select id="sensibilite-peau" required>
+            <option value="">-- Choisir la sensibilité --</option>
+            <option value="Faible">Faible</option>
+            <option value="Modérée">Modérée</option>
+            <option value="Élevée (rougeurs fréquentes)">Élevée (rougeurs fréquentes)</option>
+          </select>
+        </div>
+
+        <div class="groupe-boutons">
+          <button type="submit" class="btn btn-primaire">Analyser Ma Peau</button>
+          <button type="button" class="btn btn-secondaire" data-aller-page="produits.html">Voir Tous Les Produits</button>
+        </div>
+      </form>
+
+      <div id="resultat-diagnostic" class="resultat-box"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-contenu">
+      <div>
+        <h3>RoseGlow Skin Care</h3>
+        <p>Analyse cutanée rapide & conseils sur mesure</p>
+      </div>
+      <div class="footer-liens">
+        <a href="index.html">Accueil</a>
+        <a href="diagnostic.html">Diagnostic</a>
+        <a href="produits.html">Produits</a>
+        <a href="commande.html">Commande</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-lien-instagram>Page Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
